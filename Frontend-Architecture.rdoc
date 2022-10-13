@@ -12,9 +12,9 @@ This is the documentation of the Frontend Architecture. It is done using React a
      |      |
      |       --- ui
      |      |     |
+     |      |     --- css
      |      |     |
-     |      |     |
-     |      |     |
+     |      |     --- js
      |      |     |
      |      |     |
      |      |     |
