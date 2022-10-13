@@ -1,0 +1,37 @@
+This is the documentation of the Frontend Architecture. It is done using React and Typescript. It can be visualized as such (main branch): 
+
+     client
+     |
+      --- node_modules
+     |      
+     |
+      --- public
+     |
+     |
+      --- src
+     |      |
+     |       --- ui
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+     |      |     |
+    
+     |
+      --- pages
+            |
+             --- Home
+            |
+             --- FAQPage
+            |
+             --- LandlordPage
+            |
+             --- NotFoundPage
+            |
+             --- ReviewPage
+`
