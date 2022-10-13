@@ -22,16 +22,3 @@ This is the documentation of the Frontend Architecture. It is done using React a
      |      |     |
      |      |     |
     
-     |
-      --- pages
-            |
-             --- Home
-            |
-             --- FAQPage
-            |
-             --- LandlordPage
-            |
-             --- NotFoundPage
-            |
-             --- ReviewPage
-`
